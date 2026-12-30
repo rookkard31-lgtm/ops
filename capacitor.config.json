@@ -1,0 +1,12 @@
+{
+  "appId": "com.padops.launcher",
+  "appName": "PAD OPS",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#111312",
+    "allowMixedContent": false
+  }
+}
