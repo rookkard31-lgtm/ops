@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" fill="#141715" />
+  <polygon points="256,88 424,256 256,424 88,256" stroke="#D99B26" stroke-width="18" stroke-linejoin="miter" fill="none" />
+  <rect x="248" y="64" width="16" height="72" fill="#D99B26" />
+  <rect x="248" y="376" width="16" height="72" fill="#D99B26" />
+  <rect x="64" y="248" width="72" height="16" fill="#D99B26" />
+  <rect x="376" y="248" width="72" height="16" fill="#D99B26" />
+  <rect x="192" y="168" width="128" height="176" rx="14" stroke="#D99B26" stroke-width="14" fill="#1C201D" />
+  <rect x="212" y="192" width="24" height="24" rx="4" fill="#D99B26" />
+  <rect x="244" y="192" width="24" height="24" rx="4" fill="#D99B26" />
+  <rect x="276" y="192" width="24" height="24" rx="4" fill="#D99B26" />
+  <rect x="212" y="226" width="24" height="24" rx="4" fill="#D99B26" />
+  <rect x="244" y="226" width="24" height="24" rx="4" fill="#EAEBE6" />
+  <rect x="276" y="226" width="24" height="24" rx="4" fill="#EAEBE6" />
+  <rect x="212" y="260" width="24" height="24" rx="4" fill="#EAEBE6" />
+  <rect x="244" y="260" width="24" height="24" rx="4" fill="#EAEBE6" />
+  <rect x="276" y="260" width="24" height="24" rx="4" fill="#EAEBE6" />
+  <rect x="212" y="296" width="88" height="24" rx="4" fill="#EAEBE6" />
+</svg>

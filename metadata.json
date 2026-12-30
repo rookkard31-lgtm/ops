@@ -1,0 +1,6 @@
+{
+  "name": "PAD OPS",
+  "description": "ลันเชอร์แท็บเล็ตแนวแทคติคอลและชุดจัดการล้างขยะ HyperOS สำหรับ Redmi Pad 2 (6GB) เน้นความไว เสถียร ใช้งานได้จริงแบบออฟไลน์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
